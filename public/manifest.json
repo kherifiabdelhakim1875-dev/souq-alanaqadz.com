@@ -1,0 +1,29 @@
+{
+  "id": "/",
+  "name": "الأناقة (Alanaqa) - أزياء الجملة والتجزئة",
+  "short_name": "الأناقة",
+  "description": "منصة ربط وتنسيق مباشر بين ورشات الألبسة والمحلات في الـ 58 ولاية تحت القانون الجزائري 18-05 و 18-07",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0c0a09",
+  "theme_color": "#1c1917",
+  "lang": "ar-DZ",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/og-preview.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["shopping", "business", "fashion"]
+}

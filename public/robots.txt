@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /treasury
+Disallow: /admin
+Disallow: /vendor
+
+Sitemap: https://souq-alanaqadz.com/sitemap.xml
